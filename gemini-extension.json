@@ -1,0 +1,11 @@
+{
+  "name": "postcapy",
+  "version": "1.0.0",
+  "description": "Draft and schedule social posts, find open slots in your calendar, and review performance with Postcapy.",
+  "mcpServers": {
+    "postcapy": {
+      "httpUrl": "https://postcapy.com/mcp",
+      "description": "Sign in to Postcapy with OAuth to work with your content calendar."
+    }
+  }
+}

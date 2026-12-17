@@ -1,0 +1,19 @@
+{
+  "name": "postcapy",
+  "owner": {
+    "name": "Postcapy",
+    "url": "https://postcapy.com"
+  },
+  "metadata": {
+    "description": "Connect Claude Code to Postcapy to plan and schedule social media posts."
+  },
+  "plugins": [
+    {
+      "name": "postcapy",
+      "source": "./",
+      "description": "Draft and schedule social posts, find open slots in your calendar, and review performance with Postcapy.",
+      "category": "productivity",
+      "homepage": "https://postcapy.com/docs/mcp"
+    }
+  ]
+}

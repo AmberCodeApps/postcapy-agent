@@ -1,0 +1,30 @@
+{
+  "name": "postcapy",
+  "version": "1.0.0",
+  "description": "Draft and schedule social posts, find open slots in your calendar, and review performance with Postcapy.",
+  "author": {
+    "name": "Postcapy",
+    "url": "https://postcapy.com"
+  },
+  "homepage": "https://postcapy.com/docs/mcp",
+  "repository": "https://github.com/AmberCodeApps/postcapy-agent",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "postcapy",
+    "social media",
+    "scheduling",
+    "content calendar",
+    "analytics",
+    "marketing"
+  ],
+  "skills": [
+    "./skills/postcapy"
+  ],
+  "mcpServers": {
+    "postcapy": {
+      "type": "http",
+      "url": "https://postcapy.com/mcp"
+    }
+  }
+}

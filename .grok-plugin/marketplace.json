@@ -1,0 +1,31 @@
+{
+  "name": "postcapy-agent",
+  "description": "Postcapy for AI agents: plan, draft and schedule social media posts.",
+  "owner": {
+    "name": "Postcapy",
+    "url": "https://postcapy.com"
+  },
+  "plugins": [
+    {
+      "name": "postcapy",
+      "description": "Draft and schedule social posts, find open slots in your calendar, and review performance with Postcapy.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./"
+      },
+      "homepage": "https://postcapy.com/docs/mcp",
+      "keywords": [
+        "postcapy",
+        "social media",
+        "scheduling",
+        "content calendar",
+        "analytics",
+        "marketing"
+      ],
+      "domains": [
+        "postcapy.com"
+      ]
+    }
+  ]
+}
